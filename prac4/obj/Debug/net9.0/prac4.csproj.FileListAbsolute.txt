@@ -1,0 +1,14 @@
+/Users/dbldott/Desktop/templates/prac4/prac4/bin/Debug/net9.0/prac4
+/Users/dbldott/Desktop/templates/prac4/prac4/bin/Debug/net9.0/prac4.deps.json
+/Users/dbldott/Desktop/templates/prac4/prac4/bin/Debug/net9.0/prac4.runtimeconfig.json
+/Users/dbldott/Desktop/templates/prac4/prac4/bin/Debug/net9.0/prac4.dll
+/Users/dbldott/Desktop/templates/prac4/prac4/bin/Debug/net9.0/prac4.pdb
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.AssemblyInfoInputs.cache
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.AssemblyInfo.cs
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.csproj.CoreCompileInputs.cache
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.dll
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/refint/prac4.dll
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.pdb
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/prac4.genruntimeconfig.cache
+/Users/dbldott/Desktop/templates/prac4/prac4/obj/Debug/net9.0/ref/prac4.dll
